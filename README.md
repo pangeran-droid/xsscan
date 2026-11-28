@@ -94,8 +94,19 @@ python3 xsscan.py -u https://target.com
 
 | Flag | Description | Default  |
 |:----:|-------------|----------|
-| `-u` | Target URL  | required |
-| `-d` | Crawl depth | 2        |
+| `-u`, `--url` | Target URL | required |
+| `-d`, `--depth` | Crawl depth | 2 |
+| `--delay` | Delay in milliseconds between requests | 0 |
+| `--headless` | Run Chromium in headless mode | false |
+| `--aggressive` | Use only the fastest payload per field | false |
+| `--concurrency` | Number of parallel browser tabs | 3 |
+| `--exclude` | Regex pattern to exclude; repeatable | none |
+| `--header` | Custom header (`Key: Value`); repeatable | none |
+| `--cookie` | Cookie string (`name=value; name2=value2`) | none |
+| `--evidence-dir` | Screenshot evidence directory | `evidence` |
+| `--report` | NDJSON report path | `xss_report.ndjson` |
+| `--append-report` | Append findings instead of resetting the report | false |
+| `--json-body` | Add reflection-only JSON POST probing | false |
 
 ---
 
